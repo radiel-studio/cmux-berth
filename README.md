@@ -22,7 +22,7 @@ If your agents run on a remote box in tmux, one session per worktree, and you dr
 
 ## What session naming does it expect?
 
-A worktree's session is `<repo>_<worktree>` and the main checkout's is `<repo>`. That is what [worktree-orchard](https://github.com/DivisionSt/worktree-orchard) creates, but any tool or habit that follows it works. The row gets the short name: `<worktree>`, or `main` for the main checkout. A session that does not follow the convention still opens; its row just carries the full session name, under the group for whatever repo its directory belongs to.
+A worktree's session is `<repo>_<worktree>` and the main checkout's is `<repo>`. That is what [worktree-orchard](https://github.com/radiel-studio/worktree-orchard) creates, but any tool or habit that follows it works. The row gets the short name: `<worktree>`, or `main` for the main checkout. A session that does not follow the convention still opens; its row just carries the full session name, under the group for whatever repo its directory belongs to.
 
 Session names must be letters, digits, `.`, `-` and `_`. The name is typed into the remote shell, so anything else is refused rather than quoted.
 
@@ -39,7 +39,7 @@ Session names must be letters, digits, `.`, `-` and `_`. The name is typed into 
 ## How do I install it?
 
 ```bash
-git clone https://github.com/DivisionSt/cmux-berth.git
+git clone https://github.com/radiel-studio/cmux-berth.git
 cd cmux-berth
 make install          # symlinks into ~/.local/bin; PREFIX=... to change
 ```
@@ -105,13 +105,13 @@ The tests replace ssh, cmux and fzf with stand-ins that answer in the shapes cmu
 
 ## How are versions numbered?
 
-With [semantic versioning](https://semver.org), released as git tags (`v0.1.0`) with notes on the [releases page](https://github.com/DivisionSt/cmux-berth/releases). Install a tag rather than `main` if you want to choose when you take changes.
+With [semantic versioning](https://semver.org), released as git tags (`v0.1.0`) with notes on the [releases page](https://github.com/radiel-studio/cmux-berth/releases). Install a tag rather than `main` if you want to choose when you take changes.
 
 The interface the version number protects is the command's flags; the config keys and what they mean; the `CMUX_BERTH_*` environment variables; the session naming it expects; and the `cmux-berth:<repo>` key it gives the groups it creates. A change that breaks any of those is a major version; a new feature is a minor version; a fix is a patch. While the major version is 0, a minor version may still break something, and its release notes say what.
 
 ## How do I report a problem or contribute?
 
-Bugs and ideas go in [issues](https://github.com/DivisionSt/cmux-berth/issues). Security problems go through the private route in [SECURITY.md](SECURITY.md). [CONTRIBUTING.md](CONTRIBUTING.md) says what to expect from a pull request and what it has to pass.
+Bugs and ideas go in [issues](https://github.com/radiel-studio/cmux-berth/issues). Security problems go through the private route in [SECURITY.md](SECURITY.md). [CONTRIBUTING.md](CONTRIBUTING.md) says what to expect from a pull request and what it has to pass.
 
 ## License
 
