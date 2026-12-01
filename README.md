@@ -116,3 +116,5 @@ Bugs and ideas go in [issues](https://github.com/radiel-studio/cmux-berth/issues
 ## License
 
 [MIT](LICENSE).
+
+cmux is made by Manaflow, Inc. cmux-berth is an independent tool that drives it, and is not affiliated with or endorsed by Manaflow.
