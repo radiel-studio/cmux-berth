@@ -1,0 +1,8 @@
+# Merge level 2: the maintainers team owns every path except docs/ and
+# _bmad-output/, so a pull request confined to those merges without its review.
+# A later line wins, and a pattern with no owner leaves its paths unowned.
+* @radiel-studio/maintainers
+/docs/
+/_bmad-output/
+/docs/adr/ @radiel-studio/maintainers
+/docs/agents/ @radiel-studio/maintainers

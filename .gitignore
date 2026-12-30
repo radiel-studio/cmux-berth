@@ -1,2 +1,7 @@
+/.scratch/
 /tmp/
 /tmp-images/
+HANDOFF.md
+/.claude/settings.local.json
+/.claude/worktrees/
+/.zed/worktrees/
